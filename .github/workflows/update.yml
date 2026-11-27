@@ -1,0 +1,36 @@
+name: Update prayer times
+
+on:
+  schedule:
+    - cron: "17 2 */5 * *"   # every 5 days (the API returns ~30 days per call)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch prayer times and build feed
+        env:
+          SOURCE: ${{ vars.SOURCE }}
+          CITY_ID: ${{ vars.CITY_ID }}
+          CITY_NAME: ${{ vars.CITY_NAME }}
+          TIMEZONE: ${{ vars.TIMEZONE }}
+          AWQAT_EMAIL: ${{ secrets.AWQAT_EMAIL }}
+          AWQAT_PASSWORD: ${{ secrets.AWQAT_PASSWORD }}
+          LANGUAGE: ${{ vars.LANGUAGE }}
+          ALARM_MINUTES: ${{ vars.ALARM_MINUTES }}
+        run: python3 diyanet_ical.py update
+      - name: Commit feed
+        run: |
+          git config user.name "prayer-times-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/prayer-times.ics data/prayer-times.json
+          git diff --cached --quiet || git commit -m "Update prayer times"
+          git push
