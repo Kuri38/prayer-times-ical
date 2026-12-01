@@ -321,7 +321,57 @@
    "isha": "18:26",
    "maghrib": "16:44",
    "sunrise": "08:35"
+  },
+  "2026-12-27": {
+   "asr": "14:25",
+   "dhuhr": "12:45",
+   "fajr": "06:39",
+   "gmtOffset": null,
+   "hijri": "18 Recep 1448",
+   "isha": "18:27",
+   "maghrib": "16:45",
+   "sunrise": "08:35"
+  },
+  "2026-12-28": {
+   "asr": "14:26",
+   "dhuhr": "12:45",
+   "fajr": "06:40",
+   "gmtOffset": null,
+   "hijri": "19 Recep 1448",
+   "isha": "18:28",
+   "maghrib": "16:45",
+   "sunrise": "08:35"
+  },
+  "2026-12-29": {
+   "asr": "14:27",
+   "dhuhr": "12:46",
+   "fajr": "06:40",
+   "gmtOffset": null,
+   "hijri": "20 Recep 1448",
+   "isha": "18:28",
+   "maghrib": "16:46",
+   "sunrise": "08:35"
+  },
+  "2026-12-30": {
+   "asr": "14:28",
+   "dhuhr": "12:46",
+   "fajr": "06:40",
+   "gmtOffset": null,
+   "hijri": "21 Recep 1448",
+   "isha": "18:29",
+   "maghrib": "16:47",
+   "sunrise": "08:35"
+  },
+  "2026-12-31": {
+   "asr": "14:29",
+   "dhuhr": "12:47",
+   "fajr": "06:40",
+   "gmtOffset": null,
+   "hijri": "22 Recep 1448",
+   "isha": "18:30",
+   "maghrib": "16:48",
+   "sunrise": "08:35"
   }
  },
- "updatedAt": "2026-11-27T02:26:27+00:00"
+ "updatedAt": "2026-12-01T19:27:17+00:00"
 }
